@@ -1091,3 +1091,4 @@ if __name__ == "__main__":
     print(f"Fusion experiment results: {type(results)}")
 
     print(f"\nTotal execution time: {time.time() - start:.2f} seconds")
+
